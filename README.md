@@ -25,7 +25,8 @@ Right now I'm focused on becoming **Fullstack (React + Node/NestJS)** by buildin
 ---
 
 ## Featured repositories
-- 📌 `eGestalt-psycholgy-management-system` (finished) 
+- 📌 `eGestalt-psycholgy-management-system` (finished)
+- 📌 `Carmin-printing-companies-system` (in progress) 
 - 📌 `javascript-deep-dive` (in progress) — fundamentals + exercises
 - 📌 `react-mini-projects` (in progress) - fetch + events + rendering
 - 📌 `nest-api-practice` (coming soon)
