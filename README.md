@@ -1,11 +1,11 @@
 # Hi, I'm Tadeo 👋
 
 I'm a **Software Developer in progress** with a strong foundation in **C# (OOP)** and experience building real-world solutions for process digitalization.  
-Right now I'm focused on becoming **Fullstack (React + Node/NestJS)** by building projects consistently and improving every day.
+Right now I'm focused on becoming **Fullstack (React + ASP.NET Core)** by building projects consistently and improving every day.
 
 📍 Córdoba, Argentina  
 🎯 Goal: First developer job in 2026  
-🛠️ Background: C#/.NET (Windows Forms), SQL, Python
+🛠️ Background: C#/.NET, ASP.NET Core, SQL, Python
 
 ---
 
@@ -18,7 +18,7 @@ Right now I'm focused on becoming **Fullstack (React + Node/NestJS)** by buildin
 ---
 
 ## Tech stack
-**Main:** C#, .NET, SQL, Python  
+**Main:** C#, .NET, SQL, Python, ASP.NET Core
 **Learning (current focus):** JavaScript, React, Node.js, NestJS, Tailwind CSS  
 **Tools:** Git, VS Code, Visual Studio, SQL Server
 
