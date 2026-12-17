@@ -1,6 +1,6 @@
 # Hi, I'm Tadeo 👋
 
-I'm a **Software Developer in progress** with a strong foundation in **C# (OOP)** and experience building real-world solutions for process digitalization.  
+I'm a **Software Developer** with a strong foundation in **C# (OOP)** and experience building real-world solutions for process digitalization.  
 Right now I'm focused on becoming **Fullstack (React + ASP.NET Core)** by building projects consistently and improving every day.
 
 📍 Córdoba, Argentina  
@@ -10,16 +10,14 @@ Right now I'm focused on becoming **Fullstack (React + ASP.NET Core)** by buildi
 ---
 
 ## What I'm working on now
-- Deepening **JavaScript (ES6+)**
-- Building with **React + Vite**
-- Learning backend architecture with **Node.js / NestJS**
-- Improving my workflow with **Git/GitHub**
+- Developing a web application for a printing company using ASP.NET Core WEB API + React.
+
 
 ---
 
 ## Tech stack
-**Main:** C#, .NET, SQL, Python, ASP.NET Core
-**Learning (current focus):** JavaScript, React, Node.js, NestJS, Tailwind CSS  
+**Main:** C#, .NET, SQL, Python
+**Learning (current focus):** ASP.NET Core, Entity Framework, React.
 **Tools:** Git, VS Code, Visual Studio, SQL Server
 
 ---
@@ -27,9 +25,10 @@ Right now I'm focused on becoming **Fullstack (React + ASP.NET Core)** by buildi
 ## Featured repositories
 - 📌 `eGestalt-psycholgy-management-system` (finished)
 - 📌 `Carmin-printing-companies-system` (in progress) 
+- 📌 `ASP.NET-Core-WEB-API---Practice-Project` (in progress) 
 - 📌 `javascript-deep-dive` (in progress) — fundamentals + exercises
 - 📌 `react-mini-projects` (in progress) - fetch + events + rendering
-- 📌 `nest-api-practice` (coming soon)
+
 
 ---
 
